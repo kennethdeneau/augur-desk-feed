@@ -16,6 +16,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/augur-desk-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Saturday AM — Dec 12</title>
+      <description>Weekend morning desk brief covering since Friday evening. Intel, book, rewards, top positions. Helix. No trades placed.</description>
+      <pubDate>Sat, 12 Dec 2026 12:59:45 GMT</pubDate>
+      <guid isPermaLink="false">augur-desk-2026-12-12-weekend-am</guid>
+      <enclosure url="https://kennethdeneau.github.io/augur-desk-feed/episodes/2026-12-12-weekend-am.mp3" length="5796480" type="audio/mpeg"/>
+      <itunes:duration>00:06:02</itunes:duration>
+    </item>
+    <item>
       <title>Friday PM — Dec 11</title>
       <description>Weekday evening desk brief covering since this morning. Intel, book, LIPs, volume, top positions. Helix. No trades placed.</description>
       <pubDate>Fri, 11 Dec 2026 23:12:56 GMT</pubDate>
