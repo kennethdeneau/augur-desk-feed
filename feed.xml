@@ -16,6 +16,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://kennethdeneau.github.io/augur-desk-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Monday PM — Dec 28</title>
+      <description>Desk brief covering news since the last brief. Intel, book, rewards, volume, top positions. Helix. No trades placed.</description>
+      <pubDate>Mon, 28 Dec 2026 23:20:08 GMT</pubDate>
+      <guid isPermaLink="false">augur-desk-2026-12-28-pm</guid>
+      <enclosure url="https://kennethdeneau.github.io/augur-desk-feed/episodes/2026-12-28-pm.mp3" length="10583808" type="audio/mpeg"/>
+      <itunes:duration>00:11:01</itunes:duration>
+    </item>
+    <item>
       <title>Monday AM — Dec 28</title>
       <description>Desk brief covering news since the last brief. Intel, book, rewards, volume, top positions. Helix. No trades placed.</description>
       <pubDate>Mon, 28 Dec 2026 10:30:06 GMT</pubDate>
